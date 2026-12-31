@@ -11,7 +11,7 @@ Desarrollador full-stack y de videojuegos en Monterrey, México. Hago juegos, ap
 
 - **[In The Dark: Bathroom Edition](https://noctishc.itch.io/in-the-dark-befc)**: son las 3 AM, eres un niño, te urge ir al baño y el baño no deja de cambiar de lugar. Lo hicimos entre dos para el Epic AI MegaJam, en nuestra primera vez con Unreal, dirigiendo agentes de IA conectados al editor. [Código y dev log](https://github.com/Carlos-HC/in-the-dark-BEPublic). `Unreal Engine 5` `Claude Code`
 - **Pinja**: una paloma ninja pelea contra águilas en 2D. Nació en un hackathon durante mi intercambio, con un equipo internacional: ellos hicieron el arte y yo la programación. Máquinas de estados, dash, planeo y una economía de shurikens. `Unity` `C#`
-- **Ernesto "El Toro" Espinoza**: juego en pixel art hecho en equipo en un game jam de 48 horas. `Unity`
+- **[Ernesto "El Toro" Espinoza](https://github.com/Rock-PLH/Lucha_Game_Jam/tree/Rock)**: juego en pixel art hecho en equipo en un game jam de 48 horas. Yo programé el generador del mapa infinito, la cámara y la lava. `Unity` `C#`
 - **Juego 3D sin título**: en desarrollo. `Unity` `C#`
 
 #### 🔬 Investigación
@@ -60,7 +60,7 @@ Full-stack developer and game dev from Monterrey, Mexico. I make games, web apps
 
 - **[In The Dark: Bathroom Edition](https://noctishc.itch.io/in-the-dark-befc)**: it's 3 AM, you're a kid, you need to pee, and the bathroom keeps moving. Made by two people for the Epic AI MegaJam, our first time in Unreal, directing AI agents connected to the editor. [Code and dev log](https://github.com/Carlos-HC/in-the-dark-BEPublic). `Unreal Engine 5` `Claude Code`
 - **Pinja**: a ninja pigeon fights eagles in 2D. Started at a hackathon during my student exchange, with an international team: they made the art, I wrote the code. State machines, dashing, gliding and a shuriken economy. `Unity` `C#`
-- **Ernesto "El Toro" Espinoza**: pixel art game made with a team in a 48-hour jam. `Unity`
+- **[Ernesto "El Toro" Espinoza](https://github.com/Rock-PLH/Lucha_Game_Jam/tree/Rock)**: pixel art game made with a team in a 48-hour jam. I coded the endless level generator, the camera and the lava. `Unity` `C#`
 - **Untitled 3D game**: in development. `Unity` `C#`
 
 #### 🔬 Research
